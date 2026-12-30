@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-30T13:54:51.879Z",
-  "totalModels": 148,
+  "updatedAt": "2026-12-30T14:54:59.730Z",
+  "totalModels": 238,
   "models": [
     {
       "id": "aloe_wera_plant_3d_model",
@@ -1051,9 +1051,9 @@
       ]
     },
     {
-      "id": "low_poly_trees_free",
-      "file": "models/low_poly_trees_free.glb",
-      "sizeKB": 1021,
+      "id": "low_poly_trees_free__Tree_0",
+      "file": "models/low_poly_trees_free__Tree_0.glb",
+      "sizeKB": 1523,
       "archetype": "tree",
       "phenology": "deciduous",
       "parts": {
@@ -1064,16 +1064,42 @@
       "bloomMonths": [],
       "fruitingMonths": [],
       "nodes": [
-        "Sketchfab_model",
-        "root",
-        "GLTF_SceneRootNode",
-        "Tree_0",
         "Object_4",
-        "Object_5",
-        "Tree-1_1",
+        "Object_5"
+      ]
+    },
+    {
+      "id": "low_poly_trees_free__Tree-1_1",
+      "file": "models/low_poly_trees_free__Tree-1_1.glb",
+      "sizeKB": 1528,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": true,
+        "flowers": false,
+        "foliageAlphaTest": true
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
         "Object_7",
-        "Object_8",
-        "Tree-2_2",
+        "Object_8"
+      ]
+    },
+    {
+      "id": "low_poly_trees_free__Tree-2_2",
+      "file": "models/low_poly_trees_free__Tree-2_2.glb",
+      "sizeKB": 1526,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": true,
+        "flowers": false,
+        "foliageAlphaTest": true
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
         "Object_10",
         "Object_11"
       ]
@@ -1104,9 +1130,9 @@
       ]
     },
     {
-      "id": "optimized_potted_plants",
-      "file": "models/optimized_potted_plants.glb",
-      "sizeKB": 312,
+      "id": "optimized_potted_plants__Pot_1",
+      "file": "models/optimized_potted_plants__Pot_1.glb",
+      "sizeKB": 287,
       "archetype": "shrub",
       "phenology": "deciduous",
       "parts": {
@@ -1117,21 +1143,245 @@
       "bloomMonths": [],
       "fruitingMonths": [],
       "nodes": [
-        "Sketchfab_model",
-        "dd1419c236a147aabfe5d4f3b1fffa92.fbx",
-        "RootNode",
-        "Pot",
-        "Pot_Low_PolyPlant_0",
-        "Pot_1",
-        "Pot_1_Low_PolyPlant_0",
-        "Pot_2",
-        "Pot_2_Low_PolyPlant_0",
-        "Pot_9",
-        "Pot_9_Low_PolyPlant_0",
-        "Pot_10",
-        "Pot_10_Low_PolyPlant_0",
-        "Pot_11",
+        "Pot_1_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_10",
+      "file": "models/optimized_potted_plants__Pot_10.glb",
+      "sizeKB": 287,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_10_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_11",
+      "file": "models/optimized_potted_plants__Pot_11.glb",
+      "sizeKB": 287,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
         "Pot_11_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_12",
+      "file": "models/optimized_potted_plants__Pot_12.glb",
+      "sizeKB": 284,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_12_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_13",
+      "file": "models/optimized_potted_plants__Pot_13.glb",
+      "sizeKB": 284,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_13_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_14",
+      "file": "models/optimized_potted_plants__Pot_14.glb",
+      "sizeKB": 284,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_14_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_2",
+      "file": "models/optimized_potted_plants__Pot_2.glb",
+      "sizeKB": 287,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_2_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_3",
+      "file": "models/optimized_potted_plants__Pot_3.glb",
+      "sizeKB": 292,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_3_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_4",
+      "file": "models/optimized_potted_plants__Pot_4.glb",
+      "sizeKB": 283,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_4_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_5",
+      "file": "models/optimized_potted_plants__Pot_5.glb",
+      "sizeKB": 283,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_5_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_6",
+      "file": "models/optimized_potted_plants__Pot_6.glb",
+      "sizeKB": 283,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_6_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_7",
+      "file": "models/optimized_potted_plants__Pot_7.glb",
+      "sizeKB": 292,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_7_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_8",
+      "file": "models/optimized_potted_plants__Pot_8.glb",
+      "sizeKB": 292,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_8_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot_9",
+      "file": "models/optimized_potted_plants__Pot_9.glb",
+      "sizeKB": 287,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_9_Low_PolyPlant_0"
+      ]
+    },
+    {
+      "id": "optimized_potted_plants__Pot",
+      "file": "models/optimized_potted_plants__Pot.glb",
+      "sizeKB": 287,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_Low_PolyPlant_0"
       ]
     },
     {
@@ -1169,9 +1419,9 @@
       ]
     },
     {
-      "id": "plants_saplings",
-      "file": "models/plants_saplings.glb",
-      "sizeKB": 964,
+      "id": "plants_saplings__Saplings_A_001",
+      "file": "models/plants_saplings__Saplings_A_001.glb",
+      "sizeKB": 6,
       "archetype": "shrub",
       "phenology": "deciduous",
       "parts": {
@@ -1182,21 +1432,330 @@
       "bloomMonths": [],
       "fruitingMonths": [],
       "nodes": [
-        "RootNode",
-        "Saplings_A",
-        "Saplings_A.001",
-        "Saplings_A.002",
-        "Saplings_A.003",
-        "Saplings_B",
-        "Saplings_B.001",
-        "Saplings_B.002",
-        "Saplings_B.003",
-        "Saplings_C",
-        "Saplings_C.001",
-        "Saplings_C.002",
-        "Saplings_C.003",
-        "Saplings_D",
+        "Saplings_A.001"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_A_002",
+      "file": "models/plants_saplings__Saplings_A_002.glb",
+      "sizeKB": 5,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_A.002"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_A_003",
+      "file": "models/plants_saplings__Saplings_A_003.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_A.003"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_A",
+      "file": "models/plants_saplings__Saplings_A.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_A"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_B_001",
+      "file": "models/plants_saplings__Saplings_B_001.glb",
+      "sizeKB": 8,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_B.001"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_B_002",
+      "file": "models/plants_saplings__Saplings_B_002.glb",
+      "sizeKB": 5,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_B.002"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_B_003",
+      "file": "models/plants_saplings__Saplings_B_003.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_B.003"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_B",
+      "file": "models/plants_saplings__Saplings_B.glb",
+      "sizeKB": 7,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_B"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_C_001",
+      "file": "models/plants_saplings__Saplings_C_001.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_C.001"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_C_002",
+      "file": "models/plants_saplings__Saplings_C_002.glb",
+      "sizeKB": 5,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_C.002"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_C_003",
+      "file": "models/plants_saplings__Saplings_C_003.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_C.003"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_C",
+      "file": "models/plants_saplings__Saplings_C.glb",
+      "sizeKB": 7,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_C"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_D_001",
+      "file": "models/plants_saplings__Saplings_D_001.glb",
+      "sizeKB": 9,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
         "Saplings_D.001"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_D_002",
+      "file": "models/plants_saplings__Saplings_D_002.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_D.002"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_D_003",
+      "file": "models/plants_saplings__Saplings_D_003.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_D.003"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_D",
+      "file": "models/plants_saplings__Saplings_D.glb",
+      "sizeKB": 7,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_D"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_E_001",
+      "file": "models/plants_saplings__Saplings_E_001.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_E.001"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_E_002",
+      "file": "models/plants_saplings__Saplings_E_002.glb",
+      "sizeKB": 5,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_E.002"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_E_003",
+      "file": "models/plants_saplings__Saplings_E_003.glb",
+      "sizeKB": 6,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_E.003"
+      ]
+    },
+    {
+      "id": "plants_saplings__Saplings_E",
+      "file": "models/plants_saplings__Saplings_E.glb",
+      "sizeKB": 4,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Saplings_E"
       ]
     },
     {
@@ -1980,23 +2539,6 @@
       ]
     },
     {
-      "id": "SM_F11_Arch_Floor_Oak_Boards",
-      "file": "models/SM_F11_Arch_Floor_Oak_Boards.glb",
-      "sizeKB": 169,
-      "archetype": "tree",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "SM_F11_Arch_Floor_Oak_Boards"
-      ]
-    },
-    {
       "id": "SM_F11_Arch_Wall_East_Opening",
       "file": "models/SM_F11_Arch_Wall_East_Opening.glb",
       "sizeKB": 195,
@@ -2062,23 +2604,6 @@
       "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Wall_West_Window"
-      ]
-    },
-    {
-      "id": "SM_F11_Art_Framed_Botanical_62x82",
-      "file": "models/SM_F11_Art_Framed_Botanical_62x82.glb",
-      "sizeKB": 301,
-      "archetype": "tree",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "SM_F11_Art_Framed_Botanical_62x82"
       ]
     },
     {
@@ -2512,40 +3037,6 @@
       ]
     },
     {
-      "id": "SM_F11_Shelf_Oak_Open_100",
-      "file": "models/SM_F11_Shelf_Oak_Open_100.glb",
-      "sizeKB": 289,
-      "archetype": "tree",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "SM_F11_Shelf_Oak_Open_100"
-      ]
-    },
-    {
-      "id": "SM_F11_Stool_Oak_Round_45",
-      "file": "models/SM_F11_Stool_Oak_Round_45.glb",
-      "sizeKB": 297,
-      "archetype": "tree",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "SM_F11_Stool_Oak_Round_45"
-      ]
-    },
-    {
       "id": "SM_F11_Watering_Can_Long_Spout",
       "file": "models/SM_F11_Watering_Can_Long_Spout.glb",
       "sizeKB": 198,
@@ -2560,23 +3051,6 @@
       "fruitingMonths": [],
       "nodes": [
         "SM_F11_Watering_Can_Long_Spout"
-      ]
-    },
-    {
-      "id": "SM_F11_Window_Steel_Casement_270x230",
-      "file": "models/SM_F11_Window_Steel_Casement_270x230.glb",
-      "sizeKB": 334,
-      "archetype": "tree",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": false,
-        "foliageAlphaTest": true
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "SM_F11_Window_Steel_Casement_270x230"
       ]
     },
     {
@@ -2598,189 +3072,9 @@
       ]
     },
     {
-      "id": "SM_Mobile44_1",
-      "file": "models/SM_Mobile44_1.glb",
-      "sizeKB": 740,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_1"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_10",
-      "file": "models/SM_Mobile44_10.glb",
-      "sizeKB": 745,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_10"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_2",
-      "file": "models/SM_Mobile44_2.glb",
-      "sizeKB": 740,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_2"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_3",
-      "file": "models/SM_Mobile44_3.glb",
-      "sizeKB": 740,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_3"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_4",
-      "file": "models/SM_Mobile44_4.glb",
-      "sizeKB": 743,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_4"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_5",
-      "file": "models/SM_Mobile44_5.glb",
-      "sizeKB": 746,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_5"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_6",
-      "file": "models/SM_Mobile44_6.glb",
-      "sizeKB": 746,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_6"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_7",
-      "file": "models/SM_Mobile44_7.glb",
-      "sizeKB": 742,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_7"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_8",
-      "file": "models/SM_Mobile44_8.glb",
-      "sizeKB": 747,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_8"
-      ]
-    },
-    {
-      "id": "SM_Mobile44_9",
-      "file": "models/SM_Mobile44_9.glb",
-      "sizeKB": 744,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": true,
-        "flowers": false,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [],
-      "fruitingMonths": [],
-      "nodes": [
-        "RootNode",
-        "SM_Mobile44_9"
-      ]
-    },
-    {
-      "id": "source",
-      "file": "models/source.glb",
-      "sizeKB": 759,
+      "id": "source__pine-tree-isolated-white-background-png-file-transparent-al_001",
+      "file": "models/source__pine-tree-isolated-white-background-png-file-transparent-al_001.glb",
+      "sizeKB": 70,
       "archetype": "tree",
       "phenology": "evergreen",
       "parts": {
@@ -2791,21 +3085,175 @@
       "bloomMonths": [],
       "fruitingMonths": [],
       "nodes": [
-        "FAB converted model",
-        "realism.fbx",
-        "RootNode",
-        "Tree_Branch-removebg-preview",
-        "Tree_Branch-removebg-preview_Tree_Branch-removebg-preview_0",
-        "Tree_Branch-removebg-preview.001",
-        "Tree_Branch-removebg-preview.001_Tree_Branch-removebg-preview_0",
-        "pine-tree-isolated-white-background-png-file-transparent-al.002",
-        "pine-tree-isolated-white-background-png-file-transparent-al.002_Pinetree_0",
-        "pine-tree-isolated-white-background-png-file-transparent-al.001",
-        "pine-tree-isolated-white-background-png-file-transparent-al.001_pine-tree-isolated-white-background-png-file-transparent-al.004_0",
-        "pine-tree-isolated-white-background-png-file-transparent-al.003",
-        "pine-tree-isolated-white-background-png-file-transparent-al.003_pine-tree-isolated-white-background-png-file-transparent-al.005_0",
-        "Plane.001",
-        "Plane.001_Material.002_0"
+        "pine-tree-isolated-white-background-png-file-transparent-al.001_pine-tree-isolated-white-background-png-file-transparent-al.004_0"
+      ]
+    },
+    {
+      "id": "source__pine-tree-isolated-white-background-png-file-transparent-al_002",
+      "file": "models/source__pine-tree-isolated-white-background-png-file-transparent-al_002.glb",
+      "sizeKB": 70,
+      "archetype": "tree",
+      "phenology": "evergreen",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "pine-tree-isolated-white-background-png-file-transparent-al.002_Pinetree_0"
+      ]
+    },
+    {
+      "id": "source__pine-tree-isolated-white-background-png-file-transparent-al_003",
+      "file": "models/source__pine-tree-isolated-white-background-png-file-transparent-al_003.glb",
+      "sizeKB": 71,
+      "archetype": "tree",
+      "phenology": "evergreen",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "pine-tree-isolated-white-background-png-file-transparent-al.003_pine-tree-isolated-white-background-png-file-transparent-al.005_0"
+      ]
+    },
+    {
+      "id": "source__tree_001",
+      "file": "models/source__tree_001.glb",
+      "sizeKB": 125,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "tree.001_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|1_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|2_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|3_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|4_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|5_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|6_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|7_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|8_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|9_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|10_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|11_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|12_Tree_Branch-removebg-preview_0",
+        "tree.001|Tree_Branch-removebg-preview|Dupli|13_Tree_Branch-removebg-preview_0"
+      ]
+    },
+    {
+      "id": "source__tree_002",
+      "file": "models/source__tree_002.glb",
+      "sizeKB": 103,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "tree.002_Material.001_0",
+        "tree.002_Tree_Branch-removebg-preview_0"
+      ]
+    },
+    {
+      "id": "source__tree_003",
+      "file": "models/source__tree_003.glb",
+      "sizeKB": 51,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "tree.003_Material.001_0"
+      ]
+    },
+    {
+      "id": "source__tree_004",
+      "file": "models/source__tree_004.glb",
+      "sizeKB": 70,
+      "archetype": "tree",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "tree.004_Material.001_0"
+      ]
+    },
+    {
+      "id": "source__Tree_Branch-removebg-preview_001",
+      "file": "models/source__Tree_Branch-removebg-preview_001.glb",
+      "sizeKB": 50,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Tree_Branch-removebg-preview.001_Tree_Branch-removebg-preview_0"
+      ]
+    },
+    {
+      "id": "source__Tree_Branch-removebg-preview",
+      "file": "models/source__Tree_Branch-removebg-preview.glb",
+      "sizeKB": 50,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Tree_Branch-removebg-preview_Tree_Branch-removebg-preview_0"
+      ]
+    },
+    {
+      "id": "source__tree",
+      "file": "models/source__tree.glb",
+      "sizeKB": 13,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "tree_Material.001_0"
       ]
     },
     {
@@ -3095,9 +3543,9 @@
       ]
     },
     {
-      "id": "stylized_plants_in_pots_fbx",
-      "file": "models/stylized_plants_in_pots_fbx.glb",
-      "sizeKB": 1019,
+      "id": "stylized_plants_in_pots_fbx__Composition_1",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_1.glb",
+      "sizeKB": 138,
       "archetype": "shrub",
       "phenology": "deciduous",
       "parts": {
@@ -3108,67 +3556,13 @@
       "bloomMonths": [],
       "fruitingMonths": [],
       "nodes": [
-        "Sketchfab_model",
-        "Stylized Plants in Pots.fbx",
-        "RootNode",
-        "Plant_5",
-        "Plant_5_SPP_1_0",
-        "Plant_12",
-        "Plant_12_SPP_1_0",
-        "Plant_9",
-        "Plant_9_SPP_1_0",
-        "Plant_8",
-        "Plant_8_SPP_1_0",
-        "Plant_7",
-        "Plant_7_SPP_1_0",
-        "Plant_10",
-        "Plant_10_SPP_1_0"
+        "Composition_1_SPP_1_0"
       ]
     },
     {
-      "id": "WildBerriesFree_Catalog",
-      "file": "models/WildBerriesFree_Catalog.glb",
-      "sizeKB": 30740,
-      "archetype": "shrub",
-      "phenology": "deciduous",
-      "parts": {
-        "trunk": false,
-        "flowers": true,
-        "foliageAlphaTest": false
-      },
-      "bloomMonths": [
-        4,
-        5,
-        6
-      ],
-      "fruitingMonths": [
-        7,
-        8,
-        9,
-        10
-      ],
-      "nodes": [
-        "Blueberry_Habit_A",
-        "Redcurrant_Habit_A",
-        "Blackberry_Habit_A",
-        "Strawberry_Habit_A",
-        "Cloudberry_Habit_A",
-        "Rosehip_Habit_A",
-        "Blueberry_Bloom_A",
-        "Blueberry_Bloom_B",
-        "Blueberry_Set_A",
-        "Blueberry_Set_B",
-        "Blueberry_Ripe_A",
-        "Blueberry_Ripe_B",
-        "Redcurrant_Bloom_A",
-        "Redcurrant_Bloom_B",
-        "Redcurrant_Set_A"
-      ]
-    },
-    {
-      "id": "WildBerriesFree_Showcase",
-      "file": "models/WildBerriesFree_Showcase.glb",
-      "sizeKB": 6809,
+      "id": "stylized_plants_in_pots_fbx__Composition_10",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_10.glb",
+      "sizeKB": 137,
       "archetype": "shrub",
       "phenology": "deciduous",
       "parts": {
@@ -3177,28 +3571,1063 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
-      "fruitingMonths": [
-        7,
-        8,
-        9,
-        10
-      ],
+      "fruitingMonths": [],
       "nodes": [
-        "Strawberry_Habit_A",
-        "Strawberry_Ripe_A_01",
-        "Strawberry_Ripe_B_01",
-        "Strawberry_Ripe_A_02",
-        "Strawberry_Ripe_B_02",
-        "Cloudberry_Habit_A",
-        "Cloudberry_Ripe_A_01",
-        "Cloudberry_Ripe_B",
-        "Cloudberry_Ripe_A_02",
-        "Blackberry_Habit_A",
-        "Blackberry_Ripe_A_01",
-        "Blackberry_Ripe_B_01",
-        "Blackberry_Ripe_A_02",
-        "Blackberry_Ripe_B_02",
-        "Blackberry_Ripe_A_03"
+        "Composition_10_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_11",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_11.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_11_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_12",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_12.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_12_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_13",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_13.glb",
+      "sizeKB": 135,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_13_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_14",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_14.glb",
+      "sizeKB": 135,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_14_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_15",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_15.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_15_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_16",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_16.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_16_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_17",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_17.glb",
+      "sizeKB": 139,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_17_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_18",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_18.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_18_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_19",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_19.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_19_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_2",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_2.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_2_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_20",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_20.glb",
+      "sizeKB": 139,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_20_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_21",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_21.glb",
+      "sizeKB": 139,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_21_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_22",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_22.glb",
+      "sizeKB": 135,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_22_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_23",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_23.glb",
+      "sizeKB": 147,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_23_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_24",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_24.glb",
+      "sizeKB": 147,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_24_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_25",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_25.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_25_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_26",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_26.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_26_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_27",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_27.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_27_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_28",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_28.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_28_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_29",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_29.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_29_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_3",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_3.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_3_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_30",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_30.glb",
+      "sizeKB": 136,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_30_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_31",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_31.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_31_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_32",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_32.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_32_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_33",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_33.glb",
+      "sizeKB": 144,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_33_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_34",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_34.glb",
+      "sizeKB": 144,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_34_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_35",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_35.glb",
+      "sizeKB": 153,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_35_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_36",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_36.glb",
+      "sizeKB": 153,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_36_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_37",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_37.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_37_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_38",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_38.glb",
+      "sizeKB": 180,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_38_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_39",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_39.glb",
+      "sizeKB": 180,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_39_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_4",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_4.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_4_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_40",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_40.glb",
+      "sizeKB": 143,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_40_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_41",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_41.glb",
+      "sizeKB": 143,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_41_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_42",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_42.glb",
+      "sizeKB": 135,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_42_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_43",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_43.glb",
+      "sizeKB": 140,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_43_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_44",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_44.glb",
+      "sizeKB": 139,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_44_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_45",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_45.glb",
+      "sizeKB": 140,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_45_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_5",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_5.glb",
+      "sizeKB": 138,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_5_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_6",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_6.glb",
+      "sizeKB": 135,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_6_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_7",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_7.glb",
+      "sizeKB": 146,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_7_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_8",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_8.glb",
+      "sizeKB": 146,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_8_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Composition_9",
+      "file": "models/stylized_plants_in_pots_fbx__Composition_9.glb",
+      "sizeKB": 137,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Composition_9_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_1",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_1.glb",
+      "sizeKB": 132,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_1_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_10",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_10.glb",
+      "sizeKB": 131,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_10_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_11",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_11.glb",
+      "sizeKB": 130,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_11_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_12",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_12.glb",
+      "sizeKB": 130,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_12_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_13",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_13.glb",
+      "sizeKB": 129,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_13_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_14",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_14.glb",
+      "sizeKB": 129,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_14_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_15",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_15.glb",
+      "sizeKB": 130,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_15_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_16",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_16.glb",
+      "sizeKB": 130,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_16_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_2",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_2.glb",
+      "sizeKB": 131,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_2_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_3",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_3.glb",
+      "sizeKB": 131,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_3_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_4",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_4.glb",
+      "sizeKB": 132,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_4_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_5",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_5.glb",
+      "sizeKB": 132,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_5_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_6",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_6.glb",
+      "sizeKB": 129,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_6_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_7",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_7.glb",
+      "sizeKB": 140,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_7_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_8",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_8.glb",
+      "sizeKB": 140,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_8_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Plant_9",
+      "file": "models/stylized_plants_in_pots_fbx__Plant_9.glb",
+      "sizeKB": 131,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Plant_9_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Pot_1",
+      "file": "models/stylized_plants_in_pots_fbx__Pot_1.glb",
+      "sizeKB": 133,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_1_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Pot_2",
+      "file": "models/stylized_plants_in_pots_fbx__Pot_2.glb",
+      "sizeKB": 131,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_2_SPP_1_0"
+      ]
+    },
+    {
+      "id": "stylized_plants_in_pots_fbx__Pot_3",
+      "file": "models/stylized_plants_in_pots_fbx__Pot_3.glb",
+      "sizeKB": 127,
+      "archetype": "shrub",
+      "phenology": "deciduous",
+      "parts": {
+        "trunk": false,
+        "flowers": false,
+        "foliageAlphaTest": false
+      },
+      "bloomMonths": [],
+      "fruitingMonths": [],
+      "nodes": [
+        "Pot_3_SPP_1_0"
       ]
     },
     {
