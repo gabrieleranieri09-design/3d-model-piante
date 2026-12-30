@@ -2,12 +2,12 @@ name: Aggiorna Manifest Piante 3D
 
 on:
   push:
-    branches: [ principale ]
+    branches: [ main ]
     paths:
       - 'models/**/*.glb'
       - '*.glb'
       - 'tools/manifest.mjs'
-
+  workflow_dispatch: 
 permissions:
   contents: write
 
