@@ -5,6 +5,24 @@ const ROOT_DIR = process.cwd();
 const MODELS_DIR = path.join(ROOT_DIR, 'models');
 const OUTPUT_FILE = path.join(ROOT_DIR, 'manifest_enriched.json');
 
+// Override manuali per id (o nome file senza estensione): hanno priorità sulle regole automatiche
+const OVERRIDES = {
+  // Esempi:
+  // 'Lungwort Spring': { archetype: 'herbaceous', phenology: 'deciduous', bloomMonths: [4, 5], fruitingMonths: [] },
+  // 'orange_tree_3d_model': { archetype: 'tree', phenology: 'evergreen', fruitingMonths: [11, 12, 1, 2, 3] },
+};
+
+const EVERGREEN_REGEX =
+  /aloe|anthurium|basil|croton|pothos|pathos|jade|cactus|succulent|pilea|monstera|ficus|lemon|limone|orange|arancio|citrus|agrume|zz_|dieffenbachia|calathea|peace_lily|kentia|ivy|edera|fern|felce|rubber|pine|cypress|olive|olea|evergreen|pino|cipresso|olivo|laurus|alloro|boxwood|bosso/;
+
+const TREE_REGEX =
+  /\btree\b|\bpine\b|oak|acer|olea|cypress|olive|albero|pino|lemon|limone|orange|arancio|citrus|low_poly_trees/;
+
+const HERBACEOUS_REGEX =
+  /mush|grass|fern|herb|flower|fungo|grassland|lungwort|flowering_plant/;
+
+const FRUIT_REGEX = /berry|ripe|set|picking|fruit|frutt|bacch/;
+
 function readGlbJson(filePath) {
   const buf = fs.readFileSync(filePath);
   if (buf.length < 20 || buf.toString('ascii', 0, 4) !== 'glTF') return null;
@@ -43,24 +61,22 @@ function collectGlbFiles() {
   return results.sort((a, b) => a.localeCompare(b));
 }
 
-function inferMeta(filename, gltf) {
+function inferMeta(id, filename, gltf) {
   const lower = filename.toLowerCase();
   const nodeNames = (gltf?.nodes || []).map((n) => (n.name || '').toLowerCase());
   const matNames = (gltf?.materials || []).map((m) => (m.name || '').toLowerCase());
-  const allText = [lower, ...nodeNames, ...matNames].join(' ');
+  const allText = [id.toLowerCase(), lower, ...nodeNames, ...matNames].join(' ');
 
   let archetype = 'shrub';
-  if (/pine|tree|oak|acer|olea|cypress|olive|albero|pino/.test(allText)) {
+  if (TREE_REGEX.test(allText)) {
     archetype = 'tree';
   } else if (/bush|hedge|cespuglio|rosa|hydrangea/.test(allText)) {
     archetype = 'shrub';
-  } else if (/mush|grass|fern|herb|flower|fungo/.test(allText)) {
+  } else if (HERBACEOUS_REGEX.test(allText)) {
     archetype = 'herbaceous';
   }
 
-  const phenology = /pine|cypress|olive|olea|evergreen|pino|cipresso|olivo/.test(allText)
-    ? 'evergreen'
-    : 'deciduous';
+  const phenology = EVERGREEN_REGEX.test(allText) ? 'evergreen' : 'deciduous';
 
   const hasTrunk =
     nodeNames.some((n) => /trunk|bark|stem|wood|tronco/.test(n)) ||
@@ -71,8 +87,9 @@ function inferMeta(filename, gltf) {
     matNames.some((m) => /flower|bloom|petal|fiore/.test(m));
 
   const hasAlphaBlend = (gltf?.materials || []).some((m) => m.alphaMode === 'BLEND');
+  const hasFruit = FRUIT_REGEX.test(allText);
 
-  return {
+  const base = {
     archetype,
     phenology,
     parts: {
@@ -81,6 +98,19 @@ function inferMeta(filename, gltf) {
       foliageAlphaTest: hasAlphaBlend,
     },
     bloomMonths: hasFlowers ? [4, 5, 6] : [],
+    fruitingMonths: hasFruit ? [7, 8, 9, 10] : [],
+  };
+
+  const override = OVERRIDES[id];
+  if (!override) return base;
+
+  return {
+    ...base,
+    ...override,
+    parts: {
+      ...base.parts,
+      ...(override.parts || {}),
+    },
   };
 }
 
@@ -98,8 +128,8 @@ function main() {
       gltf = null;
     }
 
-    const meta = inferMeta(relFile, gltf);
     const id = path.basename(relFile, path.extname(relFile));
+    const meta = inferMeta(id, relFile, gltf);
 
     return {
       id,
