@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-30T13:46:23.509Z",
+  "updatedAt": "2026-12-30T13:54:51.879Z",
   "totalModels": 148,
   "models": [
     {
@@ -8,13 +8,14 @@
       "file": "models/aloe_wera_plant_3d_model.glb",
       "sizeKB": 389,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_27e76cdc-6ff4-4471-bdee-0be1091bd261"
       ]
@@ -24,13 +25,14 @@
       "file": "models/anthurium_plant_3d_model.glb",
       "sizeKB": 732,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_efff474d-04d5-4a83-971e-780687749749"
       ]
@@ -40,13 +42,14 @@
       "file": "models/basil_plant_3d_model.glb",
       "sizeKB": 772,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_e9a848ec-f176-4631-ba3d-602e288a1759"
       ]
@@ -63,6 +66,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Berry_LOD1"
       ]
@@ -82,6 +91,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Blackberry_Bloom_A_LOD1"
@@ -103,6 +118,12 @@
         5,
         6
       ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Bloom_B_LOD1"
       ]
@@ -122,6 +143,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Blackberry_Habit_A",
@@ -148,6 +175,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Habit_A_LOD1"
       ]
@@ -164,6 +197,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Habit_A",
         "Blackberry_Ripe_A_01",
@@ -189,6 +228,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Habit_A",
         "Blackberry_Set_A_01",
@@ -214,6 +259,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Ripe_A_LOD1"
       ]
@@ -230,6 +281,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Ripe_B_LOD1"
       ]
@@ -246,6 +303,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Set_A_LOD1"
       ]
@@ -262,6 +325,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blackberry_Set_B_LOD1"
       ]
@@ -278,6 +347,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Berry_LOD1"
       ]
@@ -297,6 +372,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Blueberry_Bloom_A_LOD1"
@@ -318,6 +399,12 @@
         5,
         6
       ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Bloom_B_LOD1"
       ]
@@ -337,6 +424,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Blueberry_Habit_A",
@@ -368,6 +461,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Habit_A_LOD1"
       ]
@@ -384,6 +483,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Habit_A",
         "Blueberry_Ripe_A_01",
@@ -414,6 +519,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Habit_A",
         "Blueberry_Set_A_01",
@@ -444,6 +555,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Ripe_A_LOD1"
       ]
@@ -460,6 +577,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Ripe_B_LOD1"
       ]
@@ -476,6 +599,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Set_A_LOD1"
       ]
@@ -492,6 +621,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Set_B_LOD1"
       ]
@@ -508,6 +643,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Berry_LOD1"
       ]
@@ -527,6 +668,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Cloudberry_Bloom_A_LOD1"
@@ -548,6 +695,12 @@
         5,
         6
       ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Bloom_B_LOD1"
       ]
@@ -567,6 +720,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Cloudberry_Habit_A",
@@ -588,6 +747,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Habit_A_LOD1"
       ]
@@ -604,6 +769,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Habit_A",
         "Cloudberry_Ripe_A_01",
@@ -624,6 +795,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Habit_A",
         "Cloudberry_Set_A_01",
@@ -644,6 +821,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Ripe_A_LOD1"
       ]
@@ -660,6 +843,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Ripe_B_LOD1"
       ]
@@ -676,6 +865,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Set_A_LOD1"
       ]
@@ -692,6 +887,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Cloudberry_Set_B_LOD1"
       ]
@@ -701,13 +902,14 @@
       "file": "models/croton_plant_3d_model.glb",
       "sizeKB": 843,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_3bb4e3ce-1613-4683-a48c-a9e64d597fa8"
       ]
@@ -724,6 +926,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_04f40858-0413-4edd-8951-4f83dd24a824"
       ]
@@ -733,13 +936,14 @@
       "file": "models/fern_plant_3d_model.glb",
       "sizeKB": 905,
       "archetype": "herbaceous",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_93a07b45-0894-41ec-ba64-79cd253abb53"
       ]
@@ -749,13 +953,14 @@
       "file": "models/free_pilea_peperomioides_terracotta_pot.glb",
       "sizeKB": 1032,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": true
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "dd3c0dc147c94b64b13dc7d8a4102d00.fbx",
@@ -771,13 +976,14 @@
       "file": "models/free_pothos_potted_plant_money_plant.glb",
       "sizeKB": 830,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": true
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "ce6de248fdee413fae242a30c4473ab8.fbx",
@@ -804,6 +1010,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Grassland Foliage LowPoly",
         "Grassland Ground LowPoly"
@@ -814,13 +1021,14 @@
       "file": "models/green_pothos_plant_3d_model_1.glb",
       "sizeKB": 771,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_2b8c66db-41ed-4e29-8a92-b12f3b49bfc0"
       ]
@@ -830,13 +1038,14 @@
       "file": "models/jade_plant_3d_model.glb",
       "sizeKB": 827,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_0167f275-2aeb-4e85-84c1-82624e698007"
       ]
@@ -853,6 +1062,7 @@
         "foliageAlphaTest": true
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "root",
@@ -884,6 +1094,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Bark_spring",
         "Flower_Blue_spring",
@@ -904,6 +1115,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "dd1419c236a147aabfe5d4f3b1fffa92.fbx",
@@ -927,13 +1139,14 @@
       "file": "models/orange_tree_3d_model.glb",
       "sizeKB": 859,
       "archetype": "tree",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_09504e5c-3cfb-4dbf-a846-3475ac271070"
       ]
@@ -950,6 +1163,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_236071eb-a02e-44d2-8df4-383fea93276c"
       ]
@@ -966,6 +1180,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "Saplings_A",
@@ -996,6 +1211,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_01c927e1-e77f-4188-a5b8-910bf152f4ab"
       ]
@@ -1005,13 +1221,14 @@
       "file": "models/potted_cactus_3d_model.glb",
       "sizeKB": 971,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_0755c16d-69ed-4aa4-baab-cc3d62f145ed"
       ]
@@ -1021,13 +1238,14 @@
       "file": "models/potted_calathea_plant_3d_model.glb",
       "sizeKB": 770,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_fe0d16ab-2da7-40a0-b296-85b9fed1347e"
       ]
@@ -1044,6 +1262,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_762c12c8-3d4d-4bde-8f0d-e1f7d6503739"
       ]
@@ -1053,13 +1272,14 @@
       "file": "models/potted_lemon_tree_3d_model.glb",
       "sizeKB": 777,
       "archetype": "tree",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_5443ae12-7d5e-4942-ad2d-f271989f9f71"
       ]
@@ -1069,13 +1289,14 @@
       "file": "models/potted_peace_lily_3d_model_1.glb",
       "sizeKB": 748,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_0e5a3259-47bb-480b-872d-51e15ae4e621"
       ]
@@ -1085,13 +1306,14 @@
       "file": "models/potted_satin_pathos_plant_3d_model.glb",
       "sizeKB": 803,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_548f3fb3-f98e-4caa-a8e3-20df5676cf34"
       ]
@@ -1101,13 +1323,14 @@
       "file": "models/potted_succulent_3d_model.glb",
       "sizeKB": 682,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_f3aefd7c-bcc6-4994-b629-3b6efdc3bfbc"
       ]
@@ -1124,6 +1347,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Berry_LOD1"
       ]
@@ -1144,6 +1373,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Redcurrant_Bloom_A_LOD1"
       ]
@@ -1164,6 +1394,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Redcurrant_Bloom_B_LOD1"
       ]
@@ -1184,6 +1415,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Redcurrant_Habit_A",
         "Redcurrant_Bloom_A_01",
@@ -1212,6 +1444,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Redcurrant_Habit_A_LOD1"
       ]
@@ -1228,6 +1461,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Habit_A",
         "Redcurrant_Ripe_A_01",
@@ -1256,6 +1495,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Habit_A",
         "Redcurrant_Ripe_A_01",
@@ -1284,6 +1529,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Habit_A",
         "Redcurrant_Set_A_01",
@@ -1312,6 +1563,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Ripe_A_LOD1"
       ]
@@ -1328,6 +1585,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Ripe_B_LOD1"
       ]
@@ -1344,6 +1607,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Set_A_LOD1"
       ]
@@ -1360,6 +1629,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Redcurrant_Set_B_LOD1"
       ]
@@ -1376,6 +1651,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Berry_LOD1"
       ]
@@ -1396,6 +1677,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Rosehip_Bloom_A_LOD1"
       ]
@@ -1416,6 +1698,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Rosehip_Bloom_B_LOD1"
       ]
@@ -1436,6 +1719,7 @@
         5,
         6
       ],
+      "fruitingMonths": [],
       "nodes": [
         "Rosehip_Habit_A",
         "Rosehip_Bloom_A_01",
@@ -1463,6 +1747,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Rosehip_Habit_A_LOD1"
       ]
@@ -1479,6 +1764,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Habit_A",
         "Rosehip_Ripe_A_01",
@@ -1506,6 +1797,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Habit_A",
         "Rosehip_Set_A_01",
@@ -1533,6 +1830,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Ripe_A_LOD1"
       ]
@@ -1549,6 +1852,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Ripe_B_LOD1"
       ]
@@ -1565,6 +1874,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Set_A_LOD1"
       ]
@@ -1581,6 +1896,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Rosehip_Set_B_LOD1"
       ]
@@ -1597,6 +1918,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_9360c05b-e3c8-43b3-93e8-8af1532b14e8"
       ]
@@ -1613,6 +1935,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "root",
@@ -1627,13 +1950,14 @@
       "file": "models/rubber_plant_3d_model.glb",
       "sizeKB": 673,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": false,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_7b5926bd-7c22-4b92-8ef0-3341ce39426f"
       ]
@@ -1650,6 +1974,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Ceiling_Plaster"
       ]
@@ -1666,6 +1991,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Floor_Oak_Boards"
       ]
@@ -1682,6 +2008,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Wall_East_Opening"
       ]
@@ -1698,6 +2025,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Wall_North_Sage"
       ]
@@ -1714,6 +2042,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Wall_South"
       ]
@@ -1730,6 +2059,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Arch_Wall_West_Window"
       ]
@@ -1746,6 +2076,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Art_Framed_Botanical_62x82"
       ]
@@ -1762,6 +2093,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Curtain_Linen_Panel"
       ]
@@ -1778,6 +2110,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Curtain_Rod_Iron_310"
       ]
@@ -1786,7 +2119,7 @@
       "id": "SM_F11_Plant_Aloe_Table",
       "file": "models/SM_F11_Plant_Aloe_Table.glb",
       "sizeKB": 1676,
-      "archetype": "tree",
+      "archetype": "shrub",
       "phenology": "evergreen",
       "parts": {
         "trunk": false,
@@ -1794,6 +2127,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Aloe_Table"
       ]
@@ -1810,6 +2144,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Banana_Dwarf_Floor"
       ]
@@ -1819,13 +2154,14 @@
       "file": "models/SM_F11_Plant_Boston_Fern_Table.glb",
       "sizeKB": 3483,
       "archetype": "herbaceous",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Boston_Fern_Table"
       ]
@@ -1835,13 +2171,14 @@
       "file": "models/SM_F11_Plant_Calathea_Table.glb",
       "sizeKB": 1742,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Calathea_Table"
       ]
@@ -1851,13 +2188,14 @@
       "file": "models/SM_F11_Plant_Dieffenbachia_Table.glb",
       "sizeKB": 1587,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Dieffenbachia_Table"
       ]
@@ -1867,13 +2205,14 @@
       "file": "models/SM_F11_Plant_English_Ivy_Shelf.glb",
       "sizeKB": 3179,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_English_Ivy_Shelf"
       ]
@@ -1883,13 +2222,14 @@
       "file": "models/SM_F11_Plant_Kentia_Palm_Floor.glb",
       "sizeKB": 2749,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Kentia_Palm_Floor"
       ]
@@ -1899,13 +2239,14 @@
       "file": "models/SM_F11_Plant_Monstera_Floor.glb",
       "sizeKB": 3882,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Monstera_Floor"
       ]
@@ -1922,6 +2263,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Olive_Tree_Floor"
       ]
@@ -1931,13 +2273,14 @@
       "file": "models/SM_F11_Plant_Peace_Lily_Table.glb",
       "sizeKB": 2563,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Peace_Lily_Table"
       ]
@@ -1947,13 +2290,14 @@
       "file": "models/SM_F11_Plant_Pothos_Hanging.glb",
       "sizeKB": 4063,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Pothos_Hanging"
       ]
@@ -1962,7 +2306,7 @@
       "id": "SM_F11_Plant_Prickly_Pear_Table",
       "file": "models/SM_F11_Plant_Prickly_Pear_Table.glb",
       "sizeKB": 3698,
-      "archetype": "tree",
+      "archetype": "shrub",
       "phenology": "evergreen",
       "parts": {
         "trunk": false,
@@ -1970,6 +2314,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Prickly_Pear_Table"
       ]
@@ -1979,13 +2324,14 @@
       "file": "models/SM_F11_Plant_Rubber_Plant_Floor.glb",
       "sizeKB": 2131,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Rubber_Plant_Floor"
       ]
@@ -2002,6 +2348,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_Snake_Plant_Floor"
       ]
@@ -2018,6 +2365,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_String_of_Pearls_Hanging"
       ]
@@ -2026,7 +2374,7 @@
       "id": "SM_F11_Plant_Succulent_Cactus_Bowl",
       "file": "models/SM_F11_Plant_Succulent_Cactus_Bowl.glb",
       "sizeKB": 4216,
-      "archetype": "tree",
+      "archetype": "shrub",
       "phenology": "evergreen",
       "parts": {
         "trunk": true,
@@ -2034,6 +2382,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "SM_F11_Plant_Succulent_Cactus_Bowl"
       ]
@@ -2043,13 +2397,14 @@
       "file": "models/SM_F11_Plant_ZZ_Table.glb",
       "sizeKB": 1965,
       "archetype": "shrub",
-      "phenology": "deciduous",
+      "phenology": "evergreen",
       "parts": {
         "trunk": true,
         "flowers": false,
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Plant_ZZ_Table"
       ]
@@ -2066,6 +2421,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Basket_Woven"
       ]
@@ -2082,6 +2438,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Bowl_Glazed_Teal"
       ]
@@ -2098,6 +2455,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Fibrestone_Tall"
       ]
@@ -2114,6 +2472,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Jardiniere_Grey"
       ]
@@ -2130,6 +2489,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Tapered_Cream"
       ]
@@ -2146,6 +2506,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Pot_Terracotta_Saucer"
       ]
@@ -2162,6 +2523,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Shelf_Oak_Open_100"
       ]
@@ -2178,6 +2540,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Stool_Oak_Round_45"
       ]
@@ -2194,6 +2557,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Watering_Can_Long_Spout"
       ]
@@ -2210,6 +2574,7 @@
         "foliageAlphaTest": true
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "SM_F11_Window_Steel_Casement_270x230"
       ]
@@ -2226,6 +2591,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_ItalianTress_Olive"
@@ -2243,6 +2609,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_1"
@@ -2260,6 +2627,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_10"
@@ -2277,6 +2645,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_2"
@@ -2294,6 +2663,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_3"
@@ -2311,6 +2681,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_4"
@@ -2328,6 +2699,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_5"
@@ -2345,6 +2717,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_6"
@@ -2362,6 +2735,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_7"
@@ -2379,6 +2753,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_8"
@@ -2396,6 +2771,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "RootNode",
         "SM_Mobile44_9"
@@ -2413,6 +2789,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "FAB converted model",
         "realism.fbx",
@@ -2443,6 +2820,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_9c40b3c8-263c-419a-a89c-5123737bc1d4"
       ]
@@ -2459,6 +2837,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Berry_LOD1"
       ]
@@ -2478,6 +2862,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Strawberry_Bloom_A_LOD1"
@@ -2499,6 +2889,12 @@
         5,
         6
       ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Bloom_B_LOD1"
       ]
@@ -2518,6 +2914,12 @@
         4,
         5,
         6
+      ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
       ],
       "nodes": [
         "Strawberry_Habit_A",
@@ -2540,6 +2942,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Habit_A_LOD1"
       ]
@@ -2556,6 +2964,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Habit_A",
         "Strawberry_Ripe_A_01",
@@ -2577,6 +2991,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Habit_A",
         "Strawberry_Set_A_01",
@@ -2598,6 +3018,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Ripe_A_LOD1"
       ]
@@ -2614,6 +3040,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Ripe_B_LOD1"
       ]
@@ -2630,6 +3062,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Set_A_LOD1"
       ]
@@ -2646,6 +3084,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Set_B_LOD1"
       ]
@@ -2662,6 +3106,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "Sketchfab_model",
         "Stylized Plants in Pots.fbx",
@@ -2696,6 +3141,12 @@
         5,
         6
       ],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Blueberry_Habit_A",
         "Redcurrant_Habit_A",
@@ -2726,6 +3177,12 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [
+        7,
+        8,
+        9,
+        10
+      ],
       "nodes": [
         "Strawberry_Habit_A",
         "Strawberry_Ripe_A_01",
@@ -2756,6 +3213,7 @@
         "foliageAlphaTest": false
       },
       "bloomMonths": [],
+      "fruitingMonths": [],
       "nodes": [
         "tripo_node_53c7b2f1-72ad-45e6-bb4b-6c97d0733fd9"
       ]
